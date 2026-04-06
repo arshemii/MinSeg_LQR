@@ -45,8 +45,8 @@ Generated build folders and temporary files were removed to keep the repository 
 
 ## Videos
 
-These two demo files are stored in the `assets` folder.  
-On GitHub, you can click them and play them directly in the browser:
+You can watch two demo files that are stored in the `assets` folder.  
+They show the final behavior of the robot in both simulation and real:
 
 - [Real robot balancing demo](assets/real_robot_demo.mp4)
 - [Simscape simulation demo](assets/simscape_demo.mp4)
