@@ -1,0 +1,33 @@
+# MATLAB / Simulink generated files
+*.slxc
+*.asv
+*.mexa64
+*.mexw64
+*.mexmaci64
+
+# Code generation / build outputs
+slprj/
+*_ert_rtw/
+test_ert_rtw/
+sfprj/
+work/
+cache/
+
+# Compiled firmware / binaries
+*.elf
+*.hex
+*.eep
+*.o
+*.obj
+*.dep
+*.mk
+*.bat
+
+# MATLAB data and temp files
+*.mat
+*.log
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
